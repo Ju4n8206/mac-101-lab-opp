@@ -20,7 +20,6 @@ public:
         cout << "I sell " << Goods << endl;
         cout << "I am located in " << Location << endl;
         cout << "My daily goal is $" << DailyGoal << endl;
-        cout << "------------------------" << endl;
     }
 
    
